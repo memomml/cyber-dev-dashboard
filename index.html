@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>memomml // Cyber Dev Terminal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid-bg"></div>
+  <main class="terminal">
+    <header class="terminal-bar">
+      <div class="dots">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+      </div>
+      <div class="title">memomml@github:~/cyber-dev-dashboard</div>
+    </header>
+
+    <section class="terminal-body" id="output">
+      <p class="banner">Welcome to <strong>memomml</strong> Cyber Developer Terminal v1.0</p>
+      <p class="muted">Type <code>help</code> and press Enter to explore commands.</p>
+    </section>
+
+    <form class="prompt-row" id="cmd-form">
+      <span class="prompt">memomml@dev:~$</span>
+      <input type="text" id="cmd-input" autocomplete="off" autofocus placeholder="help | whoami | skills | projects | github" />
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+:root {
+  --bg: #070b12;
+  --panel: rgba(13, 17, 23, 0.92);
+  --cyan: #00f5d4;
+  --purple: #9b5de5;
+  --text: #d0d7de;
+  --muted: #6e7681;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "JetBrains Mono", "Fira Code", Consolas, monospace;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.grid-bg {
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 245, 212, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 245, 212, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+  pointer-events: none;
+}
+
+.terminal {
+  width: min(860px, 100%);
+  background: var(--panel);
+  border: 1px solid rgba(0, 245, 212, 0.3);
+  border-radius: 12px;
+  box-shadow: 0 0 40px rgba(0, 245, 212, 0.12);
+  overflow: hidden;
+  position: relative;
+}
+
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: #0d1117;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dots { display: flex; gap: 0.45rem; }
+.dot { width: 12px; height: 12px; border-radius: 50%; }
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+.title { color: var(--muted); font-size: 0.85rem; }
+
+.terminal-body {
+  height: 380px;
+  overflow-y: auto;
+  padding: 1.25rem;
+  line-height: 1.6;
+  font-size: 0.92rem;
+}
+
+.banner { color: var(--cyan); margin-top: 0; }
+.muted { color: var(--muted); }
+.accent { color: var(--purple); }
+code { color: var(--cyan); }
+
+.prompt-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: #0b0f16;
+}
+
+.prompt { color: var(--cyan); font-weight: 700; }
+
+#cmd-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font: inherit;
+}
